@@ -130,7 +130,7 @@ def stemming_stopwords(li):
 
 def fetch_posters(movie_id):
     response = requests.get(
-        'https://api.themoviedb.org/3/movie/{}?api_key=6177b4297dff132d300422e0343471fb'.format(movie_id))
+        'https://api.themoviedb.org/3/movie/{}?api_key=84dd2b198a652174b657a21f09425f9f'.format(movie_id))
     data = response.json()
     try:
         str_ = "https://image.tmdb.org/t/p/w780/" + data['poster_path']
